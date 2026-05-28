@@ -189,6 +189,7 @@ Once you have built up your profile, you need to start applying for companies. I
 ## Lists of companies
 
 - [Intern Supply](http://www.intern.supply/index.html), a list of companies with internships that are currently open.
+- [Hanzilla Jobs](https://jobs.hanzilla.co/internships/), a daily-updated Canadian student jobs board for internships, co-ops, new grad, junior, and entry-level roles across tech, engineering, business, finance, sciences, and other fields.
 - Hacker News has a "who's hiring" post every year that you can search through. Search `HN Who's Hiring [month] [year]` on google to find a recent post.
 - [Breakoutlist](https://breakoutlist.com) has a list of companies that are currently experiencing large growth (and therefor will probably have more positions open)
 - [Worried about whiteboarding? Checkout this list of companies that hire without whiteboards](https://github.com/poteto/hiring-without-whiteboards)
